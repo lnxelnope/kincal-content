@@ -10,8 +10,8 @@
       "description_en": "50 everyday Thai dishes — noodles, rice plates, curries, stir-fries, salads, Isaan favorites, breakfast and sweets. Pick a menu, then choose protein and carb (rice/noodles) with quick questions; every ingredient stays editable and the pack works offline after download. Built from KinCal's ingredient database.",
       "description_th": "50 เมนูไทยยอดนิยม — ก๋วยเตี๋ยว ข้าวจานเดียว แกง ผัด ยำ อาหารอีสาน อาหารเช้า และของหวาน เลือกเมนูแล้วตอบคำถามโปรตีนและคาร์บ (ข้าว/เส้น) ได้ทันที ทุกวัตถุดิบแก้ไขได้ และใช้แบบออฟไลน์หลังดาวน์โหลด สร้างจากฐานข้อมูลวัตถุดิบในแอป",
       "dish_count": 50,
-      "size_bytes": 276055,
-      "sha256": "e912b5b53a08eecee7ce2328b8b73e76ec86a120b3acd45fabcb27fc783468f1",
+      "size_bytes": 276052,
+      "sha256": "fa949832491101408856a62932ed35f992bc42e61ae5fbf3d8985ac604401dfa",
       "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/thai-staples.json",
       "product_id": "com.nu.kincal.pack.thai_staples",
       "price_note_en": "One-time purchase · free pack updates · restore on your other devices",
@@ -40,6 +40,50 @@
         "ยำมาม่า",
         "บัวลอย"
       ]
+    },
+    {
+      "id": "thai-complete",
+      "version": "2026.12.19",
+      "name_en": "Thai Complete",
+      "name_th": "เมนูไทยจัดเต็ม",
+      "description_en": "Everything Thai — 220+ unique dishes: noodles, rice plates, curries, soups, stir-fries, salads, Isaan, snacks, grilled, breakfast, 24 desserts and 22 drinks. Protein/carb questions, sweetness slider + 0-kcal sweetener, milk choices for drinks; all editable and offline after download. Includes the 50-dish Thai Staples pack.",
+      "description_th": "เมนูไทยจัดเต็ม 220+ เมนู — ก๋วยเตี๋ยว ข้าวจานเดียว แกง ซุป ผัด ยำ อีสาน อาหารว่าง ปิ้งย่าง อาหารเช้า ของหวาน 24 และเครื่องดื่ม 22 เลือกโปรตีน/คาร์บ ปรับความหวาน/น้ำตาล 0 แคล เลือกนมในเครื่องดื่ม แก้ไขได้ทุกอย่าง ใช้แบบออฟไลน์หลังดาวน์โหลด รวม 50 เมนูจาก Thai Staples",
+      "dish_count": 222,
+      "size_bytes": 1106000,
+      "sha256": "36283e6acad0c0277b1ea834ff5e54f1ebc0a2b2717b5ccad41b504bc4b88e6e",
+      "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/thai-complete.json",
+      "product_id": "com.nu.kincal.pack.thai_complete",
+      "price_note_en": "One-time purchase · includes all 50 Thai Staples dishes · free updates · restore on other devices",
+      "price_note_th": "ซื้อครั้งเดียว · รวม 50 เมนูจาก Thai Staples · อัปเดตฟรี · กู้คืนได้บนอุปกรณ์อื่น",
+      "highlights_en": [
+        "Boat noodle soup",
+        "Pad thai",
+        "Khao moo daeng",
+        "Panang curry",
+        "Tom yum nam khon",
+        "Laab",
+        "Khao soi",
+        "Thai iced tea",
+        "Bua loi",
+        "Mango sticky rice"
+      ],
+      "highlights_th": [
+        "ก๋วยเตี๋ยวเรือ",
+        "ผัดไทย",
+        "ข้าวหมูแดง",
+        "แกงพะแนง",
+        "ต้มยำน้ำข้น",
+        "ลาบ",
+        "ข้าวซอย",
+        "ชาไทย",
+        "บัวลอย",
+        "ข้าวเหนียวมะม่วง"
+      ],
+      "supersedes": [
+        "thai-staples"
+      ],
+      "compare_note_en": "Best value: for only ~฿10 more than Thai Staples you get ~170 extra dishes + 24 desserts + 22 drinks — everything for ฿49",
+      "compare_note_th": "คุ้มที่สุด: จ่ายเพิ่มเพียง ~฿10 จาก Thai Staples ได้เพิ่ม ~170 เมนู + ของหวาน 24 + เครื่องดื่ม 22 — ครบทุกอย่างในราคา ฿49"
     }
   ]
 }

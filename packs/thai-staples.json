@@ -591,9 +591,9 @@
         "plate",
         "editable_protein"
       ],
-      "kcal": 593.3,
+      "kcal": 593.8,
       "protein_g": 31.9,
-      "carbs_g": 54.7,
+      "carbs_g": 54.9,
       "fat_g": 27.1,
       "notes": "Wok-fried rice noodles with chicken and egg; chicken can be swapped for pork or shrimp. Noodle weight is cooked. Default protein: chicken — editable in-app; one entry covers kuay teow kua chicken/pork/seafood.",
       "ingredients": [
@@ -700,7 +700,7 @@
           "position": 11,
           "text": "lime",
           "slug": null,
-          "fdc_id": 168156,
+          "fdc_id": 168155,
           "grams": 10.0,
           "role": "fruit",
           "optional": true
@@ -5511,10 +5511,10 @@
         "lime",
         "bowl"
       ],
-      "kcal": 314.5,
-      "protein_g": 34.7,
-      "carbs_g": 24.7,
-      "fat_g": 8.4,
+      "kcal": 373.3,
+      "protein_g": 37.2,
+      "carbs_g": 28.4,
+      "fat_g": 12.3,
       "notes": "Creamy tom yum enriched with evaporated milk; shrimp can be swapped for chicken or mixed seafood. Serve with jasmine rice (not included).",
       "ingredients": [
         {
@@ -5538,8 +5538,8 @@
         {
           "position": 2,
           "text": "evaporated milk",
-          "slug": "milk_2",
-          "fdc_id": 172205,
+          "slug": null,
+          "fdc_id": 171276,
           "grams": 70.0,
           "role": "dairy",
           "optional": false
@@ -10058,17 +10058,17 @@
         "pumpkin",
         "bowl"
       ],
-      "kcal": 444.9,
-      "protein_g": 5.5,
-      "carbs_g": 56.4,
-      "fat_g": 23.8,
+      "kcal": 446.0,
+      "protein_g": 5.1,
+      "carbs_g": 57.7,
+      "fat_g": 23.3,
       "notes": "Glutinous rice balls with taro and pumpkin in sweet coconut milk; usually served warm. Swap taro and pumpkin for sweet potato or corn if you prefer.",
       "ingredients": [
         {
           "position": 0,
           "text": "glutinous rice flour",
           "slug": null,
-          "fdc_id": 168898,
+          "fdc_id": 169714,
           "grams": 35.0,
           "role": "carb",
           "optional": false
