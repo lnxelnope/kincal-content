@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-19",
+  "packs": [
+    {
+      "id": "thai-staples",
+      "version": "2026.12.19",
+      "name_en": "Thai Staples",
+      "name_th": "เมนูไทยสามัญ",
+      "description_en": "50 everyday Thai dishes — noodles, rice plates, curries, stir-fries, salads, Isaan favorites, breakfast and sweets. Pick a menu, then choose protein and carb (rice/noodles) with quick questions; every ingredient stays editable and the pack works offline after download. Built from KinCal's ingredient database.",
+      "description_th": "50 เมนูไทยยอดนิยม — ก๋วยเตี๋ยว ข้าวจานเดียว แกง ผัด ยำ อาหารอีสาน อาหารเช้า และของหวาน เลือกเมนูแล้วตอบคำถามโปรตีนและคาร์บ (ข้าว/เส้น) ได้ทันที ทุกวัตถุดิบแก้ไขได้ และใช้แบบออฟไลน์หลังดาวน์โหลด สร้างจากฐานข้อมูลวัตถุดิบในแอป",
+      "dish_count": 50,
+      "size_bytes": 274618,
+      "sha256": "26774e9d0bb86f79dca0230af9b799a466851ba280919f89482fbfb2dfc0d1b8",
+      "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/thai-staples.json",
+      "product_id": "com.nu.kincal.pack.thai_staples",
+      "price_note_en": "One-time purchase · free pack updates · restore on your other devices",
+      "price_note_th": "ซื้อครั้งเดียว · อัปเดต pack ฟรี · กู้คืนได้บนอุปกรณ์อื่น",
+      "highlights_en": [
+        "Boat noodle soup",
+        "Rad na",
+        "Khanom jeen nam ya",
+        "Khao kluk kapi",
+        "Khao moo daeng",
+        "Khao na ped",
+        "Pad prik gaeng",
+        "Thai larb",
+        "Yam mama",
+        "Bua loi"
+      ],
+      "highlights_th": [
+        "ก๋วยเตี๋ยวเรือ",
+        "ราดหน้า",
+        "ขนมจีนน้ำยา",
+        "ข้าวคลุกกะปิ",
+        "ข้าวหมูแดง",
+        "ข้าวหน้าเป็ด",
+        "ผัดพริกแกง",
+        "ลาบ",
+        "ยำมาม่า",
+        "บัวลอย"
+      ]
+    }
+  ]
+}
