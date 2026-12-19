@@ -10010,7 +10010,27 @@
           "role": "other",
           "optional": false
         }
-      ]
+      ],
+      "sweetness": {
+        "default_percent": 100,
+        "step": 10,
+        "components": [
+          {
+            "text": "palm sugar",
+            "slug": "sugar",
+            "fdc_id": 169655,
+            "grams": 12.0,
+            "role": "sauce"
+          }
+        ],
+        "zero_cal": {
+          "text": "zero_cal_sweetener",
+          "slug": "zero_cal_sweetener",
+          "fdc_id": 170679,
+          "grams": 1.0,
+          "role": "sauce"
+        }
+      }
     },
     {
       "slug": "bua-loi",
@@ -10116,7 +10136,27 @@
           "role": "other",
           "optional": false
         }
-      ]
+      ],
+      "sweetness": {
+        "default_percent": 100,
+        "step": 10,
+        "components": [
+          {
+            "text": "palm sugar",
+            "slug": "sugar",
+            "fdc_id": 169655,
+            "grams": 12.0,
+            "role": "sauce"
+          }
+        ],
+        "zero_cal": {
+          "text": "zero_cal_sweetener",
+          "slug": "zero_cal_sweetener",
+          "fdc_id": 170679,
+          "grams": 1.0,
+          "role": "sauce"
+        }
+      }
     },
     {
       "slug": "tub-tim-krob",
@@ -10211,7 +10251,27 @@
           "role": "other",
           "optional": false
         }
-      ]
+      ],
+      "sweetness": {
+        "default_percent": 100,
+        "step": 10,
+        "components": [
+          {
+            "text": "palm sugar",
+            "slug": "sugar",
+            "fdc_id": 169655,
+            "grams": 12.0,
+            "role": "sauce"
+          }
+        ],
+        "zero_cal": {
+          "text": "zero_cal_sweetener",
+          "slug": "zero_cal_sweetener",
+          "fdc_id": 170679,
+          "grams": 1.0,
+          "role": "sauce"
+        }
+      }
     },
     {
       "slug": "pa-thong-ko",
