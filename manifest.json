@@ -46,11 +46,11 @@
       "version": "2026.12.19",
       "name_en": "Thai Complete",
       "name_th": "เมนูไทยจัดเต็ม",
-      "description_en": "Everything Thai — 220+ unique dishes: noodles, rice plates, curries, soups, stir-fries, salads, Isaan, snacks, grilled, breakfast, 24 desserts and 22 drinks. Protein/carb questions, sweetness slider + 0-kcal sweetener, milk choices for drinks; all editable and offline after download. Includes the 50-dish Thai Staples pack.",
-      "description_th": "เมนูไทยจัดเต็ม 220+ เมนู — ก๋วยเตี๋ยว ข้าวจานเดียว แกง ซุป ผัด ยำ อีสาน อาหารว่าง ปิ้งย่าง อาหารเช้า ของหวาน 24 และเครื่องดื่ม 22 เลือกโปรตีน/คาร์บ ปรับความหวาน/น้ำตาล 0 แคล เลือกนมในเครื่องดื่ม แก้ไขได้ทุกอย่าง ใช้แบบออฟไลน์หลังดาวน์โหลด รวม 50 เมนูจาก Thai Staples",
-      "dish_count": 222,
-      "size_bytes": 1106000,
-      "sha256": "36283e6acad0c0277b1ea834ff5e54f1ebc0a2b2717b5ccad41b504bc4b88e6e",
+      "description_en": "Everything Thai — 215 unique dishes: noodles, rice plates, curries, soups, stir-fries, salads, Isaan, snacks, grilled, breakfast, 24 desserts and 15 specialty drinks. Protein/carb questions, sweetness slider + 0-kcal sweetener, milk choices for drinks; all editable and offline after download. Includes the 50-dish Thai Staples pack; basic Thai tea/coffee drinks are free in the base app.",
+      "description_th": "เมนูไทยจัดเต็ม 215 เมนู — ก๋วยเตี๋ยว ข้าวจานเดียว แกง ซุป ผัด ยำ อีสาน อาหารว่าง ปิ้งย่าง อาหารเช้า ของหวาน 24 และเครื่องดื่มพิเศษ 15 เลือกโปรตีน/คาร์บ ปรับความหวาน/น้ำตาล 0 แคล เลือกนมในเครื่องดื่ม แก้ไขได้ทุกอย่าง ใช้แบบออฟไลน์หลังดาวน์โหลด รวม 50 เมนูจาก Thai Staples (ชา/กาแฟพื้นฐานอยู่ในแอปฟรีแล้ว)",
+      "dish_count": 215,
+      "size_bytes": 1081569,
+      "sha256": "3cbd48b64582018ba2a29149c2f9c4d09869859dfa9d4e2c32148382071a4134",
       "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/thai-complete.json",
       "product_id": "com.nu.kincal.pack.thai_complete",
       "price_note_en": "One-time purchase · includes all 50 Thai Staples dishes · free updates · restore on other devices",
@@ -63,7 +63,7 @@
         "Tom yum nam khon",
         "Laab",
         "Khao soi",
-        "Thai iced tea",
+        "Thai iced cocoa",
         "Bua loi",
         "Mango sticky rice"
       ],
@@ -75,15 +75,15 @@
         "ต้มยำน้ำข้น",
         "ลาบ",
         "ข้าวซอย",
-        "ชาไทย",
+        "โกโก้",
         "บัวลอย",
         "ข้าวเหนียวมะม่วง"
       ],
       "supersedes": [
         "thai-staples"
       ],
-      "compare_note_en": "Best value: for only ~฿10 more than Thai Staples you get ~170 extra dishes + 24 desserts + 22 drinks — everything for ฿49",
-      "compare_note_th": "คุ้มที่สุด: จ่ายเพิ่มเพียง ~฿10 จาก Thai Staples ได้เพิ่ม ~170 เมนู + ของหวาน 24 + เครื่องดื่ม 22 — ครบทุกอย่างในราคา ฿49"
+      "compare_note_en": "Best value: for only ~฿10 more than Thai Staples you get ~165 extra dishes + 24 desserts + 15 specialty drinks — everything for ฿49",
+      "compare_note_th": "คุ้มที่สุด: จ่ายเพิ่มเพียง ~฿10 จาก Thai Staples ได้เพิ่ม ~165 เมนู + ของหวาน 24 + เครื่องดื่มพิเศษ 15 — ครบทุกอย่างในราคา ฿49"
     }
   ]
 }
