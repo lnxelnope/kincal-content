@@ -4,7 +4,7 @@ Official downloadable menu packs for **Offline Calorie Tracker (KinCal)**.
 
 | File | Purpose |
 |---|---|
-| `manifest.json` | Pack catalogue read by the app (versions, sizes, SHA-256, StoreKit product IDs, compare note) |
+| `manifest.json` | Pack catalogue read by the app (versions, sizes, SHA-256, StoreKit product IDs, `price_thb` for DEBUG local test mode, compare note) |
 | `packs/thai-staples.json` | **Thai Staples** — 50 Thai dishes · **฿39** one-time IAP `com.nu.kincal.pack.thai_staples` (starter / bait tier) |
 | `packs/thai-complete.json` | **Thai Complete** — **215** Thai dishes incl. **24 desserts + 15 specialty drinks** · **฿49** one-time IAP `com.nu.kincal.pack.thai_complete` (best value; includes all 50 Staples dishes) |
 | `packs/world-staples.json` | **World Staples** — 50 iconic world dishes from 30+ cuisines · **฿39** one-time IAP `com.nu.kincal.pack.world_staples` (starter / bait tier) |
