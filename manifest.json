@@ -14,6 +14,7 @@
       "sha256": "fa949832491101408856a62932ed35f992bc42e61ae5fbf3d8985ac604401dfa",
       "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/thai-staples.json",
       "product_id": "com.nu.kincal.pack.thai_staples",
+      "price_thb": 39,
       "price_note_en": "One-time purchase · free pack updates · restore on your other devices",
       "price_note_th": "ซื้อครั้งเดียว · อัปเดต pack ฟรี · กู้คืนได้บนอุปกรณ์อื่น",
       "highlights_en": [
@@ -53,6 +54,7 @@
       "sha256": "3cbd48b64582018ba2a29149c2f9c4d09869859dfa9d4e2c32148382071a4134",
       "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/thai-complete.json",
       "product_id": "com.nu.kincal.pack.thai_complete",
+      "price_thb": 49,
       "price_note_en": "One-time purchase · includes all 50 Thai Staples dishes · free updates · restore on other devices",
       "price_note_th": "ซื้อครั้งเดียว · รวม 50 เมนูจาก Thai Staples · อัปเดตฟรี · กู้คืนได้บนอุปกรณ์อื่น",
       "highlights_en": [
@@ -97,6 +99,7 @@
       "sha256": "8c847c9de558725ee59fba910594e71ea0a1668440e1dedfef4eea5de5304ac5",
       "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/world-staples.json",
       "product_id": "com.nu.kincal.pack.world_staples",
+      "price_thb": 39,
       "price_note_en": "One-time purchase · free pack updates · restore on your other devices",
       "price_note_th": "ซื้อครั้งเดียว · อัปเดต pack ฟรี · กู้คืนได้บนอุปกรณ์อื่น",
       "highlights_en": [
@@ -134,6 +137,7 @@
       "sha256": "32001ddaeb43b67f7e9704c5c4000a7f0c0ea08a6cd9b5bd73bec272dfa8a5c9",
       "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/world-complete.json",
       "product_id": "com.nu.kincal.pack.world_complete",
+      "price_thb": 49,
       "price_note_en": "One-time purchase · includes all 50 World Staples dishes · free updates · restore on other devices",
       "price_note_th": "ซื้อครั้งเดียว · รวม 50 เมนูจาก World Staples · อัปเดตฟรี · กู้คืนได้บนอุปกรณ์อื่น",
       "highlights_en": [
