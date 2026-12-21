@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-21",
   "packs": [
     {
       "id": "thai-staples",
@@ -84,6 +84,87 @@
       ],
       "compare_note_en": "Best value: for only ~฿10 more than Thai Staples you get ~165 extra dishes + 24 desserts + 15 specialty drinks — everything for ฿49",
       "compare_note_th": "คุ้มที่สุด: จ่ายเพิ่มเพียง ~฿10 จาก Thai Staples ได้เพิ่ม ~165 เมนู + ของหวาน 24 + เครื่องดื่มพิเศษ 15 — ครบทุกอย่างในราคา ฿49"
+    },
+    {
+      "id": "world-staples",
+      "version": "2026.12.21",
+      "name_en": "World Staples",
+      "name_th": "เมนูโลกสามัญ",
+      "description_en": "50 iconic world dishes from 30+ cuisines — pasta, curries, grilled plates, stews, soups, salads, breakfast and snacks. Pick a menu, then choose protein and carb (rice/noodles/potato); every ingredient stays editable and the pack works offline after download. Built from KinCal's ingredient database.",
+      "description_th": "50 เมนูโลกยอดนิยมจากกว่า 30 อาหาร — พาสต้า แกง ปิ้งย่าง สตู ซุป สลัด อาหารเช้า และของทานเล่น เลือกเมนูแล้วตอบคำถามโปรตีนและคาร์บ (ข้าว/เส้น/มันฝรั่ง) ทุกวัตถุดิบแก้ไขได้ ใช้แบบออฟไลน์หลังดาวน์โหลด สร้างจากฐานข้อมูลวัตถุดิบในแอป",
+      "dish_count": 50,
+      "size_bytes": 280056,
+      "sha256": "8c847c9de558725ee59fba910594e71ea0a1668440e1dedfef4eea5de5304ac5",
+      "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/world-staples.json",
+      "product_id": "com.nu.kincal.pack.world_staples",
+      "price_note_en": "One-time purchase · free pack updates · restore on your other devices",
+      "price_note_th": "ซื้อครั้งเดียว · อัปเดต pack ฟรี · กู้คืนได้บนอุปกรณ์อื่น",
+      "highlights_en": [
+        "Lasagna",
+        "Tonkatsu",
+        "Bulgogi",
+        "Chicken tikka masala",
+        "Hummus",
+        "Beef Wellington",
+        "Goulash",
+        "Souvlaki",
+        "Croque monsieur"
+      ],
+      "highlights_th": [
+        "ลาซานญ่า",
+        "ทงคัตสึ",
+        "บูลโกกิ",
+        "ไก่ทิกก้ามัสซาล่า",
+        "ฮัมมุส",
+        "บีฟเวลลิงตัน",
+        "กูยาช",
+        "ซูฟลากิ",
+        "ครัวก์เมอซิเออร์"
+      ]
+    },
+    {
+      "id": "world-complete",
+      "version": "2026.12.21",
+      "name_en": "World Complete",
+      "name_th": "เมนูโลกจัดเต็ม",
+      "description_en": "World Complete — 220 dishes from 30+ cuisines: pasta, curries, stews, grills, soups, salads, breakfast, snacks, 18 desserts and 12 drinks. Protein/carb questions, milk choices for drinks, sweetness sliders + 0-kcal sweetener; all editable and offline after download. Includes the 50-dish World Staples pack. Thai dishes are in Thai Complete (separate pack).",
+      "description_th": "เมนูโลกจัดเต็ม 220 เมนูจากกว่า 30 อาหาร — พาสต้า แกง สตู ปิ้งย่าง ซุป สลัด อาหารเช้า ของทานเล่น ของหวาน 18 และเครื่องดื่ม 12 เลือกโปรตีน/คาร์บ ปรับความหวาน/น้ำตาล 0 แคล เลือกนมในเครื่องดื่ม แก้ไขได้ทุกอย่าง ใช้แบบออฟไลน์หลังดาวน์โหลด รวม 50 เมนูจาก World Staples (เมนูไทยอยู่ใน Thai Complete แยกต่างหาก)",
+      "dish_count": 220,
+      "size_bytes": 1237552,
+      "sha256": "32001ddaeb43b67f7e9704c5c4000a7f0c0ea08a6cd9b5bd73bec272dfa8a5c9",
+      "url": "https://raw.githubusercontent.com/lnxelnope/kincal-content/main/packs/world-complete.json",
+      "product_id": "com.nu.kincal.pack.world_complete",
+      "price_note_en": "One-time purchase · includes all 50 World Staples dishes · free updates · restore on other devices",
+      "price_note_th": "ซื้อครั้งเดียว · รวม 50 เมนูจาก World Staples · อัปเดตฟรี · กู้คืนได้บนอุปกรณ์อื่น",
+      "highlights_en": [
+        "Lasagna",
+        "Tonkatsu",
+        "Beef Wellington",
+        "Bulgogi",
+        "Chicken tikka masala",
+        "Hummus",
+        "Coq au vin",
+        "Enchiladas",
+        "Tiramisu",
+        "Mango lassi"
+      ],
+      "highlights_th": [
+        "ลาซานญ่า",
+        "ทงคัตสึ",
+        "บีฟเวลลิงตัน",
+        "บูลโกกิ",
+        "ไก่ทิกก้ามัสซาล่า",
+        "ฮัมมุส",
+        "ก๊อกโอกาแว็ง",
+        "เอนชิลาด้า",
+        "ทิรามิสุ",
+        "มะม่วงลัสซี่"
+      ],
+      "supersedes": [
+        "world-staples"
+      ],
+      "compare_note_en": "Best value: for only ~฿10 more than World Staples you get ~170 extra dishes + 18 desserts + 12 drinks — everything for ฿49",
+      "compare_note_th": "คุ้มที่สุด: จ่ายเพิ่มเพียง ~฿10 จาก World Staples ได้เพิ่ม ~170 เมนู + ของหวาน 18 + เครื่องดื่ม 12 — ครบทุกอย่างในราคา ฿49"
     }
   ]
 }
